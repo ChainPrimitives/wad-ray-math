@@ -1,5 +1,11 @@
 # wad-ray-math
 
+[![npm version](https://img.shields.io/npm/v/wad-ray-math.svg)](https://www.npmjs.com/package/wad-ray-math)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D16-brightgreen)](https://nodejs.org)
+[![Build](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/ChainPrimitives/wad-ray-math)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/ChainPrimitives/wad-ray-math/pulls)
+
 TypeScript BigInt implementation of [Aave's WadRayMath](https://github.com/aave/aave-v3-core/blob/master/contracts/protocol/libraries/math/WadRayMath.sol) and [PercentageMath](https://github.com/aave/aave-v3-core/blob/master/contracts/protocol/libraries/math/PercentageMath.sol). Zero dependencies. Matches on-chain Solidity precision exactly.
 
 Every DeFi protocol backend needs to replicate on-chain fixed-point math off-chain. This package makes that a proper dependency instead of a copy-paste.

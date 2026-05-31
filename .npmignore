@@ -1,0 +1,15 @@
+# Source & config — only ship the built dist
+src/
+tests/
+.github/
+coverage/
+
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+
+wad-ray-math.md
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*

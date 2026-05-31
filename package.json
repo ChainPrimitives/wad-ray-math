@@ -1,0 +1,65 @@
+{
+  "name": "wad-ray-math",
+  "version": "1.0.0",
+  "description": "TypeScript BigInt implementation of Aave's wad/ray fixed-point arithmetic. Zero dependencies. Matches on-chain Solidity precision exactly.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "keywords": [
+    "aave",
+    "wad",
+    "ray",
+    "fixed-point",
+    "defi",
+    "math",
+    "bigint",
+    "solidity",
+    "interest-rate",
+    "percentage-math"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChainPrimitives/wad-ray-math.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ChainPrimitives/wad-ray-math/issues"
+  },
+  "homepage": "https://github.com/ChainPrimitives/wad-ray-math#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@vitest/coverage-v8": "^1.6.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
